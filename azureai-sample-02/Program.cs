@@ -13,7 +13,7 @@ IChatClient chatClient =
     .AsIChatClient();
 
 // Path to the local file to summarize
-string filePath = "samples.txt"; // Change to your file path
+string filePath = "sample.txt"; // Change to your file path
 if (!File.Exists(filePath))
 {
     Console.WriteLine($"File not found: {filePath}");

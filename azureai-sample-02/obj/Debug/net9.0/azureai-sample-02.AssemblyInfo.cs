@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("azureai-sample-02")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+449994b3735e58e4ac6cba9c1565a7b322ea3125")]
 [assembly: System.Reflection.AssemblyProductAttribute("azureai-sample-02")]
 [assembly: System.Reflection.AssemblyTitleAttribute("azureai-sample-02")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
